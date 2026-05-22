@@ -1,4 +1,0 @@
-com\omar\ratelimiter\SlidingWindowLogRateLimiterTest.class
-com\omar\ratelimiter\TokenBucketRateLimiterTest.class
-com\omar\ratelimiter\ConcurrencyTest.class
-com\omar\ratelimiter\FixedWindowRateLimiterTest.class

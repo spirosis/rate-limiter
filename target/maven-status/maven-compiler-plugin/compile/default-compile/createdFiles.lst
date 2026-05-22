@@ -1,7 +1,0 @@
-com\omar\ratelimiter\FixedWindowRateLimiter$WindowCounter.class
-com\omar\ratelimiter\TokenBucketRateLimiter.class
-com\omar\ratelimiter\RateLimitResult.class
-com\omar\ratelimiter\TokenBucketRateLimiter$Bucket.class
-com\omar\ratelimiter\RateLimiter.class
-com\omar\ratelimiter\SlidingWindowLogRateLimiter.class
-com\omar\ratelimiter\FixedWindowRateLimiter.class
